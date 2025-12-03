@@ -22,7 +22,7 @@
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
 ## Description
-This is a Boking SAIG-Board Game (Back End) project. A project that made for practicing Nest.js of SAIG laboratory KMITL.
+This is a Booking SAIG-Board Game (Back End) project. A project that made for practicing Nest.js of SAIG laboratory KMITL.
 
 ## Feture:
 * Roles base
