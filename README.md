@@ -37,8 +37,8 @@ This is a Boking SAIG-Board Game (Back End) project. A project that made for pra
 
 
 ## Stack & language:
-* Next.js
-* Tailwind css
+* Nest.js
+* MongoDB
 * Type Script
 
 ## Prerequisites:
