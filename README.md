@@ -24,7 +24,7 @@
 ## Description
 This is a Booking SAIG-Board Game (Back End) project. A project that made for practicing Nest.js of SAIG laboratory KMITL.
 
-## Feture:
+## Features:
 * Roles base
 * Booking System
 * JWT Authenication
